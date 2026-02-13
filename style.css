@@ -1,0 +1,266 @@
+body {
+    font-family: "Jersey 10", sans-serif;
+     font-weight: 100;
+     background-image: url("bgGif.gif");
+}
+
+button{
+    font-family: "Jersey 10", sans-serif;
+    font-weight: 100;
+}
+
+/* Pixel-style button base (use class `btn-pixel` for the full effect) */
+button{
+    font-family: "Jersey 10", sans-serif;
+    font-weight: 100;
+    color: #fff;
+    font-family: "Jersey 10", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    border: 10px solid #000;
+    /* rounded but visually pixelated corners */
+    border-radius: 10px;
+    box-shadow: 8px 8px 0 0 #000;
+    position: relative;
+    cursor: pointer;
+    /* pixel grid overlay to give blocky/pixel look */
+    --pixel-size: 8px;
+    background: linear-gradient(180deg,#ff7a9a,#ff3a69);
+    background-image: linear-gradient(0deg, rgba(0,0,0,0.06) 50%, transparent 50%),
+                      linear-gradient(90deg, rgba(0,0,0,0.06) 50%, transparent 50%);
+    background-size: var(--pixel-size) var(--pixel-size), var(--pixel-size) var(--pixel-size);
+    image-rendering: pixelated;
+    overflow: hidden;
+    transition: transform 60ms linear, box-shadow 60ms linear;
+    
+}
+button:active{
+    transform: translate(4px,4px);
+    box-shadow: 4px 4px 0 0 #000;
+}
+
+
+
+.btngroup{
+    font-size: 70px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 70px;
+}
+
+#yesbtn{
+    font-size: 100px;
+    background-color: rgb(255, 204, 0);
+    color: black;
+    width: 200px;
+}
+#nobtn{
+    font-size: 100px;
+    background-color: rgb(210, 98, 0);
+    color: black;
+    width: 200px;
+
+}
+#yesbtn:hover{
+    background-color: #44ff00;
+    transform: translateY(-5px);
+    transition: 0.5s ease;
+}
+
+#nobtn:hover{
+    background-color: red;
+    transform: translateY(-5px);
+    transition: 0.5s ease;
+}
+
+
+
+@keyframes pulse {
+    0% {
+        transform:scale(1);
+    }
+    50% {
+        transform:scale(1.05);
+    }
+    100%{
+        transform:scale(1)
+    }
+}
+
+.question{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 50px;
+    border-radius: 10px;
+    box-shadow: #000 20px 20px 0 0;
+    animation: pulse 1.5s infinite;
+}
+
+.letter{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+#dateBtn{
+        font-family: "Jersey 10", sans-serif;
+    font-weight: 100;
+    color: #fff;
+    font-family: "Jersey 10", sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    border: 10px solid #000;
+    /* rounded but visually pixelated corners */
+    border-radius: 10px;
+    box-shadow: 8px 8px 0 0 #000;
+    position: relative;
+    cursor: pointer;
+    /* pixel grid overlay to give blocky/pixel look */
+    --pixel-size: 8px;
+    background: linear-gradient(180deg,#ff7a9a,#ff3a69);
+    background-image: linear-gradient(0deg, rgba(0,0,0,0.06) 50%, transparent 50%),
+                      linear-gradient(90deg, rgba(0,0,0,0.06) 50%, transparent 50%);
+    background-size: var(--pixel-size) var(--pixel-size), var(--pixel-size) var(--pixel-size);
+    image-rendering: pixelated;
+    overflow: hidden;
+    transition: transform 60ms linear, box-shadow 60ms linear;
+    font-size: 100px;
+    background-color: rgb(255, 204, 0);
+    color: black;
+    width: 320px;
+    align-items: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+#dateBtn:hover{
+    background-color: #44ff00;
+    transform: translateY(-5px);
+    transition: 0.5s ease;
+}
+.popUp{
+    display:none;
+    position: fixed;    
+    z-index: 1000;
+    left:0;
+    top:0;
+    width:100%;
+    height:100%;
+    background-color: rgba(0,0,0,0.06);
+}
+
+.contents{
+    background: white;
+    width: 100%;
+    height: 80%;
+    max-width: 500px;
+    max-height: 500px;
+    margin: 15px auto;
+    padding: 50px;
+    padding-bottom: 400px;
+    border-radius: 15px;
+    text-align: center;
+    position: relative;
+    animation: popIn 0.3s ease;
+    box-shadow: #743c0097 15px 15px 0 0;
+}
+
+.close{
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.choiceBtn {
+    width: 300px;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 30px;
+  color: black;
+  background-color: #ffc800;
+  margin-top: 15px;
+}
+
+.choiceBtn:hover {
+  background-color: #00ff00;
+}
+
+.response {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #d63384;
+}
+
+.response {
+    font-size: 30px;   /* make text bigger, adjust as needed */
+    font-weight: bold; /* makes it stand out */
+    color: #000000;   /* pinkish color */
+    margin-top: 15px;
+    text-align: center; /* center it under the buttons */
+}
+/* Container for the custom input section */
+.contents input#customDateInput {
+    width: 80%;                  /* takes most of the popup width */
+    padding: 12px 15px;          /* comfy padding */
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border-radius: 20px;         /* soft rounded edges */
+    border: 2px solid #ffae00;  /* pink border */
+    font-size: 16px;
+    text-align: center;           /* center the text */
+    outline: none;               /* remove default focus outline */
+    transition: all 0.3s ease;
+}
+
+/* Focus effect for input */
+.contents input#customDateInput:focus {
+    border-color: #ff8c00;       /* darker pink on focus */
+    box-shadow: 0 0 10px rgba(255, 51, 102, 0.3);
+}
+
+/* Submit button styling */
+.contents button#submitCustom {
+    padding: 10px 25px;
+    border-radius: 20px;
+    background-color: #ff8800;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect for submit button */
+.contents button#submitCustom:hover {
+    background-color: #ffa600;
+    transform: scale(1.05);
+}
+
+@keyframes popIn {
+  from { transform: scale(0.7); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

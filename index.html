@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="pixel-heart-pixelart-png.png">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentines Day Letter</title>
+</head>
+<body>
+    <img src="question.png" alt="question" class="question" id="question">
+    <div class="btngroup">
+        <button id="yesbtn">YES</button>
+        <button id="nobtn">NO</button>
+    </div>
+    <h1 id="test" style="display:none">Nice she said yes</h1>
+    <img src="letter.png" alt="letter" class="letter" id="letter" style="display:none">
+    <button id="dateBtn" style="display:none">Click Me</button>
+
+    <div id="popUp" style="display:none">
+        <div class="contents">
+            <span class="close">&times;</span>
+            <h2>Where do you want to go?</h2>
+            <h2>Choose: </h2>
+            <div class="choices">
+                <button class="choiceBtn">Samgyup Walang Anuman</button>
+                <button class="choiceBtn">Mang Inasal</button>
+                <button class="choiceBtn">KMart</button>
+                <button class="choiceBtn">Yaki Yaki Ramen </button>
+                <button class="choiceBtn">Potato Corner</button>
+                <button class="choiceBtn">Manok Express</button>
+                <button class="choiceBtn">Fiestation Sisig</button>
+            </div>
+                <h3>Or type your own idea:</h3>
+                <input type="text" id="customDateInput" placeholder="Type your idea here" />
+                <button id="submitCustom">Submit</button>
+
+              <p id="responseMessage" class="response"></p>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
